@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "neodin",
+  "version": "${version}",
+  "name": "Не один",
+  "description": "Хоррор для одиночной игры: Наблюдатель, святилища богов и сущностей, их силы.",
+  "authors": ["abdel596"],
+  "license": "MIT",
+  "icon": "assets/neodin/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.abdel.neodin.NeOdin"],
+    "client": ["com.abdel.neodin.client.NeOdinClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
